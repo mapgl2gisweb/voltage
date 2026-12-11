@@ -4,4 +4,4 @@
 library;
 
 /// Current placeholder version of the package.
-const String voltageVersion = '1.0.0';
+const String voltageVersion = '1.0.1';
